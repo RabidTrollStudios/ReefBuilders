@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reef Builders</title>
+  </head>
+  <body>
+    <header>
+      <h1>Reef Builders</h1>
+      <div id="hud"></div>
+      <div id="controls"></div>
+    </header>
+    <main>
+      <section id="stage">
+        <canvas id="reef" data-testid="reef"></canvas>
+        <div id="toolbar" data-testid="toolbar"></div>
+        <div id="waiting" data-testid="waiting-panel" hidden></div>
+        <ul id="news" data-testid="news"></ul>
+        <div id="toast" data-testid="toast"></div>
+      </section>
+      <aside id="side">
+        <div id="editor" data-testid="editor" hidden></div>
+        <div id="details"></div>
+      </aside>
+    </main>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>
