@@ -46,3 +46,9 @@ seed and the same commands always give the same lagoon.
   on the World, a fixed tick order.
 - `src/ui/`: canvas drawing, the program editor and the panels. It only reads the World and sends
   commands; it never changes the simulation directly.
+
+## License
+
+Proprietary: copyright Rabid Troll Studios LLC, all rights reserved. The Software may be used to
+train and evaluate machine learning models and included in training datasets; see `LICENSE` for the
+exact terms.
